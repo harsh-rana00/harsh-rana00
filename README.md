@@ -1,54 +1,78 @@
-# Hi, I'm Harsh Rana 👋
+Hi, I'm Harsh Rana 👋
 
-🎨 UI/UX Designer | Visual Designer | Creative Problem Solver
+🎨 UI/UX Designer | Visual Designer | App & Web Developer | Creative Problem Solver
 
-I'm a passionate UI/UX Designer with experience designing intuitive web and mobile applications, building scalable design systems, and creating impactful visual experiences. I enjoy transforming complex ideas into simple, user-friendly solutions through research, wireframing, prototyping, and visual design.
+I’m a multidisciplinary designer and developer who enjoys turning ideas into clean, intuitive, and functional digital products. I work across UI/UX design, visual design, web development, and app development — combining creativity with technology to build experiences that are not only visually appealing but also practical and easy to use.
 
-## 🚀 About Me
+I enjoy taking a product from idea → research → wireframes → UI design → prototype → development, with a strong focus on usability, performance, and visual quality.
 
-- 💼 UI/UX & Visual Designer at Hardy's Media
-- 🎓 Bachelor of Computer Applications (BCA), Marwadi University
-- 🎨 3+ years of experience in UI/UX, branding, and visual design
-- 📱 Experienced in mobile and web application design
-- 🌱 Continuously learning new design trends, accessibility practices, and user-centered design methodologies
+🚀 About Me
 
-## 🛠️ Skills
+💼 UI/UX & Visual Designer at Hardy's Media
+💻 App & Web Developer
+🎓 Bachelor of Computer Applications (BCA), Marwadi University
+🎨 3+ years of experience in UI/UX, branding, and visual design
+📱 Experience designing and developing mobile and web applications
+🧩 Experienced in creating scalable design systems and responsive interfaces
+🌱 Continuously learning new technologies, design trends, accessibility, and user-centered design practices
+🛠️ Skills
+🎨 Design
 
-### Design
-- Wireframing & Prototyping
-- User Research
-- User Flows
-- Design Thinking
-- Visual Design & Typography
-- Responsive Design
-- Accessibility & Usability
+UI/UX Design
+Wireframing & Prototyping
+User Research
+User Flows
+Design Thinking
+Visual Design & Typography
+Responsive Design
+Design Systems
+Accessibility & Usability
+Branding & Visual Identity
 
-### Tools
-- Figma
-- Adobe Illustrator
-- Adobe Photoshop
-- Adobe InDesign
-- Framer
-- Miro
+💻 Development
 
-## 📌 Featured Work
+Web Development
+App Development
+Frontend Development
+Responsive & Interactive Interfaces
+Turning Figma designs into functional digital products
+Product-focused development
 
-### Mobile App Redesign
-- Redesigned user journeys and navigation flows.
-- Created wireframes and interactive prototypes in Figma.
-- Focused on accessibility, usability, and clean visual aesthetics.
+🔧 Tools
 
-### Brand Identity Overhaul
-- Developed complete visual identity systems.
-- Defined typography, color palettes, and brand guidelines.
-- Ensured consistency across digital and marketing platforms.
+Figma
+Adobe Illustrator
+Adobe Photoshop
+Adobe InDesign
+Framer
+Miro
 
-## 📫 Connect With Me
+📌 Featured Work
 
-- LinkedIn: www.linkedin.com/in/harsh-rana-495779196
-- Behance: https://www.behance.net/
-- Email: harshrana.wrk@gmail.com
+📱 Mobile App Redesign
 
+Redesigned user journeys and navigation flows.
+Created wireframes and interactive prototypes in Figma.
+Improved usability, accessibility, and overall visual consistency.
+Focused on creating a simple and intuitive mobile experience.
+
+🌐 Web Product Design & Development
+
+Designed responsive web interfaces from concept to high-fidelity UI.
+Translated designs into functional and interactive web experiences.
+Focused on performance, usability, responsiveness, and clean visual design.
+
+🎨 Brand Identity Overhaul
+
+Developed complete visual identity systems.
+Defined typography, color palettes, and brand guidelines.
+Created consistent visual experiences across digital and marketing platforms.
+
+📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/harsh-rana-495779196
+Behance: https://www.behance.net/
+Email: harshrana.wrk@gmail.com
 ---
 
 ## `$` Stats
