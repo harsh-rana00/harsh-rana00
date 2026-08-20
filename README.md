@@ -1,79 +1,81 @@
-Hi, I'm Harsh Rana 👋
+# Hi, I'm Harsh Rana 👋
 
-🎨 UI/UX Designer | Visual Designer | App & Web Developer | Creative Problem Solver
+🎨 **UI/UX Designer | Visual Designer | App & Web Developer | Creative Problem Solver**
 
-I’m a multidisciplinary designer and developer who enjoys turning ideas into clean, intuitive, and functional digital products. I work across UI/UX design, visual design, web development, and app development — combining creativity with technology to build experiences that are not only visually appealing but also practical and easy to use.
+I’m a multidisciplinary designer and developer who enjoys turning ideas into **clean, intuitive, and functional digital products**. I work across UI/UX design, visual design, web development, and app development — combining creativity with technology to build experiences that are not only visually appealing but also practical and easy to use.
 
-I enjoy taking a product from idea → research → wireframes → UI design → prototype → development, with a strong focus on usability, performance, and visual quality.
+I enjoy taking a product from **idea → research → wireframes → UI design → prototype → development**, with a strong focus on usability, performance, and visual quality.
 
-🚀 About Me
+## 🚀 About Me
 
-💼 UI/UX & Visual Designer at Hardy's Media
-💻 App & Web Developer
-🎓 Bachelor of Computer Applications (BCA), Marwadi University
-🎨 3+ years of experience in UI/UX, branding, and visual design
-📱 Experience designing and developing mobile and web applications
-🧩 Experienced in creating scalable design systems and responsive interfaces
-🌱 Continuously learning new technologies, design trends, accessibility, and user-centered design practices
-🛠️ Skills
-🎨 Design
+* 💼 **UI/UX & Visual Designer at Hardy's Media**
+* 💻 **App & Web Developer**
+* 🎓 **Bachelor of Computer Applications (BCA), Marwadi University**
+* 🎨 **3+ years of experience** in UI/UX, branding, and visual design
+* 📱 Experience designing and developing **mobile and web applications**
+* 🧩 Experienced in creating scalable design systems and responsive interfaces
+* 🌱 Continuously learning new technologies, design trends, accessibility, and user-centered design practices
 
-UI/UX Design
-Wireframing & Prototyping
-User Research
-User Flows
-Design Thinking
-Visual Design & Typography
-Responsive Design
-Design Systems
-Accessibility & Usability
-Branding & Visual Identity
+## 🛠️ Skills
 
-💻 Development
+### 🎨 Design
 
-Web Development
-App Development
-Frontend Development
-Responsive & Interactive Interfaces
-Turning Figma designs into functional digital products
-Product-focused development
+* UI/UX Design
+* Wireframing & Prototyping
+* User Research
+* User Flows
+* Design Thinking
+* Visual Design & Typography
+* Responsive Design
+* Design Systems
+* Accessibility & Usability
+* Branding & Visual Identity
 
-🔧 Tools
+### 💻 Development
 
-Figma
-Adobe Illustrator
-Adobe Photoshop
-Adobe InDesign
-Framer
-Miro
+* Web Development
+* App Development
+* Frontend Development
+* Responsive & Interactive Interfaces
+* Turning Figma designs into functional digital products
+* Product-focused development
 
-📌 Featured Work
+### 🔧 Tools
 
-📱 Mobile App Redesign
+* Figma
+* Adobe Illustrator
+* Adobe Photoshop
+* Adobe InDesign
+* Framer
+* Miro
 
-Redesigned user journeys and navigation flows.
-Created wireframes and interactive prototypes in Figma.
-Improved usability, accessibility, and overall visual consistency.
-Focused on creating a simple and intuitive mobile experience.
+## 📌 Featured Work
 
-🌐 Web Product Design & Development
+### 📱 Mobile App Redesign
 
-Designed responsive web interfaces from concept to high-fidelity UI.
-Translated designs into functional and interactive web experiences.
-Focused on performance, usability, responsiveness, and clean visual design.
+* Redesigned user journeys and navigation flows.
+* Created wireframes and interactive prototypes in Figma.
+* Improved usability, accessibility, and overall visual consistency.
+* Focused on creating a simple and intuitive mobile experience.
 
-🎨 Brand Identity Overhaul
+### 🌐 Web Product Design & Development
 
-Developed complete visual identity systems.
-Defined typography, color palettes, and brand guidelines.
-Created consistent visual experiences across digital and marketing platforms.
+* Designed responsive web interfaces from concept to high-fidelity UI.
+* Translated designs into functional and interactive web experiences.
+* Focused on performance, usability, responsiveness, and clean visual design.
 
-📫 Connect With Me
+### 🎨 Brand Identity Overhaul
 
-LinkedIn: www.linkedin.com/in/harsh-rana-495779196
-Behance: https://www.behance.net/
-Email: harshrana.wrk@gmail.com
----
+* Developed complete visual identity systems.
+* Defined typography, color palettes, and brand guidelines.
+* Created consistent visual experiences across digital and marketing platforms.
+
+## 📫 Connect With Me
+
+**LinkedIn:** [www.linkedin.com/in/harsh-rana-495779196](http://www.linkedin.com/in/harsh-rana-495779196)
+**Behance:** https://www.behance.net/
+**Email:** [harshrana.wrk@gmail.com](mailto:harshrana.wrk@gmail.com)
+
 
 ## `$` Stats
 
