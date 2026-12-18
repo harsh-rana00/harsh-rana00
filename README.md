@@ -2,7 +2,7 @@
 
 🎨 **UI/UX Designer | Visual Designer | App & Web Developer | Creative Problem Solver**
 
-I’m a multidisciplinary designer and developer who enjoys turning ideas into **clean, intuitive, and functional digital products**. I work across UI/UX design, visual design, web development, and app development — combining creativity with technology to build experiences that are not only visually appealing but also practical and easy to use.
+I’m a multidisciplinary designer and developer who enjoys turning ideas into **clean, intuitive, and functional digital products**. I work across UI/UX design, visual design, web development, and app development, combining creativity with technology to build experiences that are not only visually appealing but also practical and easy to use.
 
 I enjoy taking a product from **idea → research → wireframes → UI design → prototype → development**, with a strong focus on usability, performance, and visual quality.
 
